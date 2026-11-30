@@ -1,0 +1,5 @@
+lenguaje: puthon
+python: 
+  -"3.10"
+script:
+  -python hola.py
